@@ -1,0 +1,1 @@
+"""Signal buffer utilities placeholder."""
